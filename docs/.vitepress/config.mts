@@ -7,6 +7,7 @@ const unifiedSidebar = [
     items: [
       { text: '香港银行卡开户全流程', link: '/bank/' },
       { text: '众安银行（ZA Bank）', link: '/bank/za-bank' },
+      { text: '建行亚洲（到港 App 开户）', link: '/bank/ccb-asia' },
       { text: '蚂蚁银行（澳门）', link: '/bank/ant-bank-macau' },
       { text: '渣打银行（免赴港见证）', link: '/bank/sc-bank' },
       { text: '恒生银行（免赴港·1带3）', link: '/bank/hangseng-bank' },
