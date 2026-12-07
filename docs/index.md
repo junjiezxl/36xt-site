@@ -71,6 +71,29 @@ features:
 
 <QuickCompare />
 
+<div class="ht-extend">
+
+## 延伸：用卡与积分 {#延伸用卡与积分}
+
+出海主线仍是上面的港卡、保号卡和路线图。这一排只放常青入口，不写带截止日期的优惠金额。
+
+<div class="ht-extend-grid">
+  <a href="/cards/guide/" class="ht-extend-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-extend-title">国内信用卡与出海怎么配</h4>
+    <p class="ht-extend-body">外币卡、全币种卡怎么接上地址证明、海淘和远程开户。活动金额不放在首页。</p>
+  </a>
+  <a href="/promo/" class="ht-extend-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-extend-title">活动日历</h4>
+    <p class="ht-extend-body">带截止日期的优惠只出现在这里。过期后改标已结束，不当作现行福利。</p>
+  </a>
+  <a href="/pos/" class="ht-extend-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-extend-title">收款工具</h4>
+    <p class="ht-extend-body">POS、码牌和支付牌照查询只做概念说明。不写进件、套现或借用他人收款码。</p>
+  </a>
+</div>
+
+</div>
+
 ## 新手 6 步出海通关打卡表
 
 不知道从哪里下手？照着下面这份清单逐项打勾即可（进度会自动保存在你的浏览器本地）：
