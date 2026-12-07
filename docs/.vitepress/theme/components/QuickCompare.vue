@@ -10,17 +10,23 @@ const recommendation = computed(() => {
     device.value === 'esim'
       ? {
           name: '菲律宾 DITO eSIM 或 香港 Club SIM',
-          cost: 'DITO 年保号 < ¥1/年 · Club SIM 约 HK$6/年',
-          reason: '你的手机支持原生 eSIM，强烈推荐中国护照正规实名的菲律宾 DITO 或香港 Club SIM！抗封号、无月租、大陆漫游免费收验证码，比无实名的英国卡稳定得多。',
+          cost: 'DITO 年保号 < ¥1/年 · Club SIM 约 HK$15/年',
+          reason: '你的手机支持原生 eSIM，强烈推荐中国护照正规实名的菲律宾 DITO，或默认 +852 的香港 Club SIM eSIM。抗封号、无月租、大陆漫游收验证码，比无实名的英国卡稳定得多。',
           link: '/sim/ph-dito',
-          linkText: '查看 DITO eSIM 开通指南 →'
+          linkText: '查看 DITO eSIM 开通指南 →',
+          note: '只要实体卡，可看丰泽 hahaSIM（年增值门槛约 HK$10）。',
+          noteLink: '/sim/hk-hahasim',
+          noteLinkText: '查看 hahaSIM 实体保号 →'
         }
       : {
           name: '实体 eSIM 写卡器（配 DITO / Club SIM）',
           cost: '芯片几十元 · DITO 年保号 < ¥1/年',
           reason: '针对国行双实体卡槽手机，目前主流且最稳妥的方案是配一张可擦写 eSIM 芯片（如 5ber/Estk），插进卡槽直接烧录 DITO 或 Club SIM，抗封且年费极低（Giffgaff 近期封卡严重已不推荐）。',
           link: '/sim/ph-dito',
-          linkText: '查看 DITO 低成本保号教程 →'
+          linkText: '查看 DITO 低成本保号教程 →',
+          note: '不想上写卡器时，可评估丰泽 hahaSIM 实体港号（年增值门槛约 HK$10）。',
+          noteLink: '/sim/hk-hahasim',
+          noteLinkText: '查看 hahaSIM 实体保号 →'
         }
 
   const bank =
@@ -102,6 +108,11 @@ const recommendation = computed(() => {
         <div class="result-cost">{{ recommendation.sim.cost }}</div>
         <p>{{ recommendation.sim.reason }}</p>
         <a :href="withBase(recommendation.sim.link)">{{ recommendation.sim.linkText }}</a>
+        <p v-if="recommendation.sim.note" class="result-note">{{ recommendation.sim.note }}</p>
+        <a
+          v-if="recommendation.sim.noteLink"
+          :href="withBase(recommendation.sim.noteLink)"
+        >{{ recommendation.sim.noteLinkText }}</a>
       </div>
 
       <div class="result-item">
