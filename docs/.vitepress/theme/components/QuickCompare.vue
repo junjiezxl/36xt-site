@@ -30,14 +30,20 @@ const recommendation = computed(() => {
           cost: '0 账户管理费 · 中银支持内地同名港币互转低损耗',
           reason: '既然近期能去香港，强烈建议肉身赴港一次搞定传统大行 + 数字银行组合！下卡稳、额度高、自带实体万事达扣账卡。',
           link: '/bank/hk-walk-in',
-          linkText: '查看赴港一日通关攻略 →'
+          linkText: '查看赴港一日通关攻略 →',
+          note: '',
+          noteLink: '',
+          noteLinkText: ''
         }
       : {
           name: '英国 iFAST Global Bank + Wise 多币种账户（远程护照申请）',
           cost: '0 管理费 · 支持护照 + 地址证明线上视频/资料审核',
           reason: '暂不方便出境时，优先选择持英国正规银行牌照的 iFAST Global Bank，配合 Wise 管理多币种收支；切勿轻信收费几千元的违规代开中介。',
           link: '/bank/remote-accounts',
-          linkText: '查看远程直开账户对比 →'
+          linkText: '查看远程直开账户对比 →',
+          note: '远程开户和海淘仍常需要一张国内全币种信用卡。',
+          noteLink: '/cards/guide/',
+          noteLinkText: '国内信用卡与出海怎么配 →'
         }
 
   return { sim, bank }
@@ -104,6 +110,11 @@ const recommendation = computed(() => {
         <div class="result-cost">{{ recommendation.bank.cost }}</div>
         <p>{{ recommendation.bank.reason }}</p>
         <a :href="withBase(recommendation.bank.link)">{{ recommendation.bank.linkText }}</a>
+        <p v-if="recommendation.bank.note" class="result-note">{{ recommendation.bank.note }}</p>
+        <a
+          v-if="recommendation.bank.noteLink"
+          :href="withBase(recommendation.bank.noteLink)"
+        >{{ recommendation.bank.noteLinkText }}</a>
       </div>
     </div>
   </div>
@@ -224,6 +235,13 @@ const recommendation = computed(() => {
 
 .result-item a:hover {
   text-decoration: underline !important;
+}
+
+.result-note {
+  margin: 10px 0 6px !important;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
 }
 
 /* Mobile Responsiveness */

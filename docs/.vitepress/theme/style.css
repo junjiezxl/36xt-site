@@ -297,6 +297,61 @@
   margin: 0 !important;
 }
 
+/* Homepage extension row: visible, lighter than 热门开卡通道 */
+.ht-extend {
+  margin: 28px 0 8px;
+  padding: 14px 16px 4px;
+  border: 1px dashed var(--ht-card-border);
+  border-radius: 12px;
+  background: transparent;
+}
+
+.vp-doc .ht-extend h2 {
+  margin: 0 0 6px !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+  font-size: 1.05rem !important;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--vp-c-text-2);
+}
+
+.ht-extend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+
+.ht-extend-card {
+  display: block;
+  text-decoration: none;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--ht-card-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: border-color 0.2s ease;
+}
+
+.ht-extend-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: none;
+}
+
+.ht-extend-title {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+  margin: 0 0 6px !important;
+}
+
+.ht-extend-body {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+  margin: 0 !important;
+}
+
 /* Step Flowchart Pills */
 .ht-flow-steps {
   display: flex;

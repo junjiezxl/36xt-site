@@ -58,8 +58,8 @@ const steps: StepItem[] = [
     time: '约 3~7 天',
     summary: '用于首次给海外手机卡（如 Giffgaff）充值激活，以及海外日常订阅支付。',
     pitfall: '避坑：选“有效期内免年费 + 免货币转换费”的银联/Visa 或 Mastercard 套卡即可，无需追求高端卡。',
-    link: '/roadmap/documents#外币信用卡准备',
-    linkText: '查看选卡建议 →'
+    link: '/cards/guide/',
+    linkText: '国内信用卡与出海怎么配 →'
   },
   {
     id: 'first_bank',

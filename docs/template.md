@@ -1,3 +1,5 @@
+> 海外手机卡和港卡教程继续用本页。常青说明（信用卡、里程、酒店、收款工具）用 [template-evergreen.md](/template-evergreen)；带截止日期的活动用 [template-promo.md](/template-promo)。活动稿要写 `officialUrl`、`updated`、`expires` 和 `export`。
+
 # [卡种/平台全称]：[一句话核心卖点，例如：零月租保号、内地免漫游费]
 
 [在此处写 1~2 段简要介绍：归属地、运营商背景、为什么推荐它、适合谁办理。]

@@ -68,6 +68,73 @@ const unifiedSidebar = [
       { text: '盈透证券（IBKR）合规指南', link: '/broker/ibkr-guide' },
       { text: '港美股与港卡防休眠关户', link: '/broker/dormant-account-alert' }
     ]
+  },
+  {
+    text: '用卡与积分',
+    collapsed: true,
+    items: [
+      { text: '信用卡', link: '/cards/' },
+      { text: '活动日历', link: '/promo/' },
+      { text: '收款工具', link: '/pos/' }
+    ]
+  }
+]
+
+const rewardsSidebar = [
+  {
+    text: '🌏 出海专栏',
+    collapsed: false,
+    items: [
+      { text: '港卡开户', link: '/bank/' },
+      { text: '海外手机卡', link: '/sim/' },
+      { text: '新手路线图', link: '/roadmap/' }
+    ]
+  },
+  {
+    text: '💳 信用卡',
+    collapsed: false,
+    items: [
+      { text: '信用卡总览', link: '/cards/' },
+      { text: '用卡入门', link: '/cards/guide/' },
+      {
+        text: '按银行',
+        collapsed: true,
+        items: [
+          { text: '工商银行', link: '/cards/icbc/' },
+          { text: '建设银行', link: '/cards/ccb/' },
+          { text: '中国银行', link: '/cards/boc/' },
+          { text: '招商银行', link: '/cards/cmb/' }
+        ]
+      }
+    ]
+  },
+  {
+    text: '✈️ 航空里程',
+    collapsed: false,
+    items: [
+      { text: '里程总览', link: '/miles/' }
+    ]
+  },
+  {
+    text: '🏨 酒店会籍',
+    collapsed: false,
+    items: [
+      { text: '会籍总览', link: '/hotel/' }
+    ]
+  },
+  {
+    text: '📅 活动日历',
+    collapsed: false,
+    items: [
+      { text: '活动日历总览', link: '/promo/' }
+    ]
+  },
+  {
+    text: '🧾 收款工具',
+    collapsed: false,
+    items: [
+      { text: '收款工具总览', link: '/pos/' }
+    ]
   }
 ]
 
@@ -103,14 +170,30 @@ export default defineConfig({
       { text: '💳 港卡使用', link: '/bank/hk-three-card', activeMatch: '^/bank/(hk-three-card|hk-card-mainland-spend|first-deposit)' },
       { text: '📱 海外手机卡', link: '/sim/', activeMatch: '^/sim/' },
       { text: '🧭 新手路线图', link: '/roadmap/', activeMatch: '^/roadmap/' },
-      { text: '📈 券商合规', link: '/broker/ibkr-guide', activeMatch: '^/broker/' }
+      { text: '📈 券商合规', link: '/broker/ibkr-guide', activeMatch: '^/broker/' },
+      {
+        text: '用卡与积分',
+        activeMatch: '^/(cards|miles|hotel|promo|pos)(/|$)',
+        items: [
+          { text: '信用卡', link: '/cards/' },
+          { text: '航空里程', link: '/miles/' },
+          { text: '酒店会籍', link: '/hotel/' },
+          { text: '活动日历', link: '/promo/' },
+          { text: '收款工具', link: '/pos/' }
+        ]
+      }
     ],
 
     sidebar: {
       '/bank/': unifiedSidebar,
       '/sim/': unifiedSidebar,
       '/roadmap/': unifiedSidebar,
-      '/broker/': unifiedSidebar
+      '/broker/': unifiedSidebar,
+      '/cards/': rewardsSidebar,
+      '/miles/': rewardsSidebar,
+      '/hotel/': rewardsSidebar,
+      '/promo/': rewardsSidebar,
+      '/pos/': rewardsSidebar
     },
 
     outline: {
@@ -130,11 +213,11 @@ export default defineConfig({
         },
         translations: {
           button: {
-            buttonText: '搜索教程 / 银行 / 卡种...',
+            buttonText: '搜索教程 / 银行 / 信用卡 / 里程...',
             buttonAriaLabel: '搜索教程'
           },
           modal: {
-            noResultsText: '未找到相关教程，试试搜索“众安”“恒生”“DITO”“Maya”“iFAST”或“地址证明”',
+            noResultsText: '未找到相关教程，试试搜索“众安”“恒生”“DITO”“Maya”“iFAST”“地址证明”“爱旅行”“招行积分”“里程”或“POS”',
             resetButtonTitle: '清空搜索条件',
             footer: {
               selectText: '跳转',
