@@ -128,6 +128,16 @@ socialTags: 示例银行, 境外账户
   assert.match(fs.readFileSync(path.join(result.outDir, '小红书', '话题标签.txt'), 'utf8'), /#示例银行/)
 })
 
+test('并列对比表按列名保留，不把两列当成问答', () => {
+  const parent = fs.mkdtempSync(path.join(os.tmpdir(), 'xt-export-'))
+  const result = exportSocial('ccb-asia', { outDir: parent })
+  const body = fs.readFileSync(path.join(result.outDir, '小红书', '正文.txt'), 'utf8')
+  assert.equal(body.includes('更适合：不太适合'), false)
+  assert.match(body, /更适合：近期本来就要去香港/)
+  assert.match(body, /不太适合：近期不能出境/)
+  assert.equal(body.includes('更适合：近期不能出境'), false)
+})
+
 test('--list 能列出众安教程', () => {
   const listed = listArticles(repoRoot).map((file) => path.basename(file))
   assert.ok(listed.includes('za-bank.md'))

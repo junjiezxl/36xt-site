@@ -178,6 +178,24 @@ function isHeaderRow(row) {
   return /^(问题|项目|对比|维度|材料|方式|特点|说明|结论|费用|渠道|卡种|步骤)/.test(head)
 }
 
+function isParallelComparisonHeader(row) {
+  if (!row || row.length < 2 || isHeaderRow(row)) return false
+  const heads = row.map((cell) => cell.replace(/\s/g, ''))
+  if (heads.some((head) => !head || charLen(head) > 8 || /[。！？]/.test(head))) return false
+  return heads.filter((head) => /适合|优点|缺点|优势|劣势/.test(head)).length >= 2
+}
+
+function comparisonPairs(header, dataRows) {
+  const pairs = []
+  for (const row of dataRows) {
+    for (let index = 0; index < header.length; index += 1) {
+      if (!header[index] || !row[index]) continue
+      pairs.push([header[index], row[index]])
+    }
+  }
+  return pairs
+}
+
 function itemLabel(item) {
   const before = stripEmoji(item).split(/[：:]/)[0].replace(/[（(].*$/, '').replace(/\s+/g, '').trim()
   if (charLen(before) < 2 || charLen(before) > 14) return ''
@@ -233,6 +251,12 @@ export function extractArticle(raw, sourcePath) {
     tableLines = []
     inTable = false
     if (!rows.length || skipSection) return
+    if (isParallelComparisonHeader(rows[0])) {
+      if (!conclusionRows) {
+        conclusionRows = comparisonPairs(rows[0], rows.slice(1)).map((row) => row.map((cell) => scrub(cell, codes)))
+      }
+      return
+    }
     const header = isHeaderRow(rows[0]) ? rows[0][0] : ''
     const dataRows = isHeaderRow(rows[0]) ? rows.slice(1) : rows
     if (/材料/.test(header) && materialLabels.length === 0) {
