@@ -8,3 +8,7 @@ docs/.vitepress/cache/
 
 drafts/
 
+# 本地平台稿（微信公众号 / 小红书），不要提交
+export/
+dist-social/
+
