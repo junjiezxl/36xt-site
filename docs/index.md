@@ -27,12 +27,12 @@ features:
     linkText: 进入港卡开户工作台
   - icon: 🎁
     title: 众安银行 & 澳门蚂蚁开户指南
-    details: 香港第一虚拟银行众安（邀请码 CJV889）与澳门蚂蚁银行（邀请码 LPJL4ERW）保姆级图文步骤、迎新福利与必开投资户提醒。
+    details: 香港第一虚拟银行众安（邀请码 CJV889，当期活动以 App 为准）与澳门蚂蚁银行（邀请码 LPJL4ERW）保姆级图文步骤与必开投资户提醒。
     link: /bank/za-bank
-    linkText: 查看开户福利与教程
+    linkText: 查看开户教程
   - icon: 📱
     title: 10 元海外保号神卡 & eSIM
-    details: 实测菲律宾 DITO（10元开卡/年保号不到1元）、香港 Club SIM（+852港卡黄金搭档）与英国 Giffgaff 防封号指南。
+    details: 菲律宾 DITO（约 10 元开卡、年保号不到 1 元）与香港 Club SIM（默认 +852 eSIM）。只要实体卡可看 hahaSIM。英国 Giffgaff 仅作防封号参考，不作为新用户首选。
     link: /sim/
     linkText: 进入手机卡专区
   - icon: 🧭
@@ -53,7 +53,7 @@ features:
   </a>
   <a href="/bank/za-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
     <h4 class="ht-qa-title">🎁 众安银行 ZA Bank（必开 0 管理费）</h4>
-    <p class="ht-qa-body">专属推荐码 <code>CJV889</code>，2,000 港币迎新回赠券包 + 20% 定存加息券 + 必开投资户提醒。</p>
+    <p class="ht-qa-body">开户时填写推荐码 <code>CJV889</code>。当期活动以 App 为准，并记得在港开通投资户。</p>
   </a>
   <a href="/bank/hangseng-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
     <h4 class="ht-qa-title">🏛️ 恒生 / 渣打银行（无需赴港内地见证）</h4>
