@@ -55,6 +55,7 @@ async function copyInvite() {
   border-radius: 12px;
   background: linear-gradient(135deg, rgba(2, 132, 199, 0.08) 0%, rgba(13, 148, 136, 0.08) 100%);
   border: 1.5px dashed var(--vp-c-brand-1);
+  max-width: 100%;
 }
 
 .ht-invite-main {
@@ -63,6 +64,14 @@ async function copyInvite() {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ht-invite-info {
+  flex: 1 1 16rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .ht-invite-tag {
@@ -117,6 +126,7 @@ async function copyInvite() {
   font-size: 13px;
   color: var(--vp-c-text-2);
   line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .ht-guide-link {
