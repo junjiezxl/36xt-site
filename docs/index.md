@@ -22,14 +22,14 @@ hero:
 features:
   - icon: 🏦
     title: 香港银行卡 2 天 1 晚全流程
-    details: 周日晚酒店连 Wi-Fi 线上开众安/恒生/大象/蚂蚁，周一早 8 点中银香港网点拿实体卡，附渣打/恒生免赴港见证与远程开卡全方案。
+    details: 周日晚酒店连 Wi-Fi，优先 App 开众安与平安数字银行；周一早 8 点中银香港网点拿实体卡。恒生、大象、蚂蚁香港只作顺手备份。文内另附渣打/恒生免赴港与护照远程方案。
     link: /bank/
     linkText: 进入港卡开户工作台
   - icon: 🎁
-    title: 众安银行 & 澳门蚂蚁开户指南
-    details: 香港第一虚拟银行众安（邀请码 CJV889，当期活动以 App 为准）与澳门蚂蚁银行（邀请码 LPJL4ERW）保姆级图文步骤与必开投资户提醒。
-    link: /bank/za-bank
-    linkText: 查看开户教程
+    title: 三家邀请开户：众安 / 平安数字 / 蚂蚁澳门
+    details: 本站主推并附邀请码：众安 CJV889、平安数字银行 4QJIW2、蚂蚁银行（澳门）LPJL4ERW。当期活动以各行 App 为准。众安记得在港开通投资户；平安数字推荐码漏填不能补。
+    link: /bank/#invite-banks
+    linkText: 查看三家邀请码
   - icon: 📱
     title: 10 元海外保号神卡 & eSIM
     details: 菲律宾 DITO（约 10 元开卡、年保号不到 1 元）与香港 Club SIM（默认 +852 eSIM）。只要实体卡可看 hahaSIM。英国 Giffgaff 仅作防封号参考，不作为新用户首选。
@@ -46,22 +46,35 @@ features:
 
 ## ⚡ 热门开卡通道一键直达
 
+前三张是本站主推的邀请开户。后面的全流程、免赴港和护照远程仍然在，只作顺手或去不了港澳时的备选。
+
 <div class="ht-qa-grid" style="margin-top: 16px;">
+  <a href="/bank/za-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-qa-title">🎁 众安银行 ZA Bank</h4>
+    <p class="ht-qa-body">主推邀请银行。人在香港用 App 开户，推荐码 <code>CJV889</code>，事后不能补。当期活动以 App 为准，并记得在港开通投资户。</p>
+  </a>
+  <a href="/bank/pingan-digital-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-qa-title">🎁 平安数字银行 PingAnDB</h4>
+    <p class="ht-qa-body">与众安同一晚、人在香港用 App 开户。推荐码 <code>4QJIW2</code>，开户时填写，漏填不能补。当期活动以 App 为准。</p>
+  </a>
+  <a href="/bank/ant-bank-macau" class="ht-qa-card" style="text-decoration: none; display: block;">
+    <h4 class="ht-qa-title">🎁 蚂蚁银行（澳门）Ant Bank Macau</h4>
+    <p class="ht-qa-body">三家主推之一，须人在澳门开户。邀请码 <code>LPJL4ERW</code>。和蚂蚁银行（香港）不是同一家。当期活动以 App 为准。</p>
+  </a>
+</div>
+
+<div class="ht-qa-grid">
   <a href="/bank/" class="ht-qa-card" style="text-decoration: none; display: block;">
     <h4 class="ht-qa-title">🇭🇰 香港银行卡 2 天 1 晚开户全流程</h4>
-    <p class="ht-qa-body">中银香港线下当场拿卡 + 众安/恒生/大象/蚂蚁酒店连 Wi-Fi 线上秒开 + 10 大高频问题解答。</p>
-  </a>
-  <a href="/bank/za-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
-    <h4 class="ht-qa-title">🎁 众安银行 ZA Bank（必开 0 管理费）</h4>
-    <p class="ht-qa-body">开户时填写推荐码 <code>CJV889</code>。当期活动以 App 为准，并记得在港开通投资户。</p>
+    <p class="ht-qa-body">周日晚主开众安 + 平安数字，周一早中银香港网点拿实体卡。恒生、大象、蚂蚁香港只作顺手备份，另附 10 大高频问题。</p>
   </a>
   <a href="/bank/hangseng-bank" class="ht-qa-card" style="text-decoration: none; display: block;">
-    <h4 class="ht-qa-title">🏛️ 恒生 / 渣打银行（无需赴港内地见证）</h4>
-    <p class="ht-qa-body">无需赴港即可开卡，恒生支持 1 人达标携 3 名直系亲属同开港卡，满期可降级普通户免管理费。</p>
+    <h4 class="ht-qa-title">🏛️ 恒生 / 渣打银行（免赴港见证，备选）</h4>
+    <p class="ht-qa-body">不去香港时再看。恒生支持 1 人达标携 3 名直系亲属同开港卡，满期可降级普通户免管理费。不替代上面三家邀请开户。</p>
   </a>
   <a href="/bank/ph-maya" class="ht-qa-card" style="text-decoration: none; display: block;">
-    <h4 class="ht-qa-title">🌍 护照远程 0 门槛开卡（Maya / iFAST）</h4>
-    <p class="ht-qa-body">内地足不出户，中国护照直开菲律宾 Maya（送虚拟 Visa/万事达 + 英文地址证明）与英国 iFAST 银行。</p>
+    <h4 class="ht-qa-title">🌍 护照远程开卡（Maya / iFAST，备选）</h4>
+    <p class="ht-qa-body">去不了港澳时的远程备选：中国护照开菲律宾 Maya（虚拟 Visa/万事达 + 英文地址证明）与英国 iFAST。不替代上面三家邀请开户。</p>
   </a>
 </div>
 
