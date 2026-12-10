@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "c79d9f41b0bcf346",
+    "type": "split",
+    "children": [
+      {
+        "id": "ecf4f43a2b8dfd0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f4ca4b8d2dec3a56",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fcb3cff545032fd8",
+    "type": "split",
+    "children": [
+      {
+        "id": "1878f571cc13ce32",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4541708fa5a2b4a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "083bc2bf90fe3d6b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "8153c24d7417a5ac",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ec26990fa487d044",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a0c9a4b380480c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "50fd2468a833d33d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "f6be5f548dcbc098",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "ec07b407a41efa8c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d3ce5db91805e85a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "914577df068ce1df",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "4541708fa5a2b4a3",
+  "lastOpenFiles": [
+    "x-banner-1500x500.png",
+    "一键导出平台稿.bat",
+    "tools/export.config.json",
+    "tools/export-social.test.mjs",
+    "tools/export-social.mjs",
+    "tools/README.md",
+    "docs/template-promo.md",
+    "docs/template-evergreen.md",
+    "docs/sim/hk-hahasim.md",
+    "docs/promo/index.md",
+    "docs/promo",
+    "docs/pos/index.md",
+    "docs/pos",
+    "docs/miles/index.md",
+    "docs/miles",
+    "docs/hotel/index.md",
+    "docs/hotel",
+    "docs/cards/icbc/index.md",
+    "docs/cards/ccb/index.md",
+    "docs/cards/guide/index.md",
+    "docs/cards/cmb/index.md",
+    "docs/cards/boc/index.md",
+    "docs/cards/index.md",
+    "docs/cards/icbc",
+    "docs/cards/ccb",
+    "docs/bank/pingan-digital-bank.md",
+    "docs/bank/ccb-asia.md"
+  ]
+}
