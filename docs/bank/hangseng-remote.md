@@ -117,6 +117,7 @@
 
 - [汇丰香港 One：内地预申请 + 赴港激活](/bank/hk-hsbc-remote)
 - [恒生银行（免赴港见证）](/bank/hangseng-bank)
+- [恒生银行开户](/bank/hangseng-open)
 - [众安银行（ZA Bank）开户攻略](/bank/za-bank)
 - [赴港开户一日通关攻略](/bank/hk-walk-in)
 - [18 家香港银行对比总表](/bank/hk-tier-guide)
